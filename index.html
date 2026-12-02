@@ -2,48 +2,116 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="google-adsense-account" content="ca-pub-4497851143738030">
-  <meta name="description" content="Download the official NEXORA AI DRAMA Android app. Get the latest APK and watch vertical micro-dramas on your phone.">
-  <meta name="theme-color" content="#090d16">
-  <title>Download NEXORA AI DRAMA — Official Android App</title>
+  <meta name="description" content="Enter the world of NEXORA AI DRAMA. Discover cinematic vertical micro-dramas and download the official Android app.">
+  <meta name="theme-color" content="#08090c">
+  <meta property="og:title" content="NEXORA AI DRAMA — Stories Beyond the Screen">
+  <meta property="og:description" content="A premium home for unforgettable vertical dramas. Download the official Android app.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://devcedrick-project.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308090c'/%3E%3Cpath d='M16 47V17h7l18 19V17h7v30h-7L23 28v19z' fill='%23d9bd83'/%3E%3C/svg%3E">
+  <title>NEXORA AI DRAMA — Stories Beyond the Screen</title>
   <style>
-    :root{color-scheme:dark;--bg:#090d16;--panel:#111a29;--text:#f4f7fb;--muted:#aab7c8;--cyan:#55d9e8;--gold:#f2c46d}
-    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#123044 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-    .wrap{width:min(960px,calc(100% - 36px));margin:auto}header{padding:24px 0;border-bottom:1px solid #263447}.brand{font-weight:800;letter-spacing:.12em;color:var(--cyan)}main{padding:68px 0 54px}h1{font-size:clamp(2.4rem,7vw,4.8rem);line-height:1.04;max-width:800px;margin:0 0 20px}h2{font-size:1.65rem;margin:0 0 12px}p{color:var(--muted);max-width:760px}.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:700}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0 54px}.btn{display:inline-block;padding:13px 21px;border-radius:10px;text-decoration:none;font-weight:800;background:var(--cyan);color:#06131b}.btn.secondary{background:transparent;color:var(--text);border:1px solid #40536b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0 50px}.card{background:var(--panel);border:1px solid #26364b;border-radius:16px;padding:20px}.card p{margin-bottom:0}section{padding:26px 0;border-top:1px solid #263447}footer{padding:28px 0 46px;color:var(--muted);font-size:.9rem}
+    :root{color-scheme:dark;--bg:#08090c;--panel:#111319;--gold:#d9bd83;--gold2:#f3e2bd;--white:#f7f5f0;--muted:#a5a5a7;--line:#ffffff18;--serif:Georgia,'Times New Roman',serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}
+    .grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.045;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E")}
+    .topbar{height:78px;position:sticky;top:0;z-index:20;display:flex;align-items:center;border-bottom:1px solid #ffffff12;background:#08090ce8;backdrop-filter:blur(18px)}.nav{width:min(1200px,calc(100% - 48px));margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:39px;height:39px}.brand-name{font-size:13px;font-weight:800;letter-spacing:.2em}.brand-sub{display:block;color:#8e8d89;font-size:8px;letter-spacing:.28em;margin-top:2px}.links{display:flex;align-items:center;gap:30px}.links a{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c2c0ba;transition:color .2s}.links a:hover{color:var(--gold2)}.nav-cta{padding:11px 17px;border:1px solid #d9bd8377;color:var(--gold2);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+    .hero{min-height:calc(100svh - 78px);position:relative;display:grid;align-items:center;overflow:hidden;border-bottom:1px solid var(--line);isolation:isolate}.hero:before{content:"";position:absolute;inset:0;z-index:-3;background:radial-gradient(ellipse at 72% 48%,#8b70452b 0,transparent 34%),radial-gradient(ellipse at 20% 90%,#293b4b28 0,transparent 38%),linear-gradient(115deg,#08090c 10%,#101116 55%,#090a0d)}.hero:after{content:"";position:absolute;z-index:-2;right:-12vw;top:5%;width:min(70vw,850px);aspect-ratio:1;border:1px solid #d9bd831c;border-radius:50%;box-shadow:0 0 0 55px #d9bd8308,0 0 0 110px #d9bd8305;animation:orbit 34s linear infinite}.hero-inner{width:min(1200px,calc(100% - 48px));margin:auto;padding:90px 0 100px;position:relative}.hero-copy{max-width:690px;position:relative;z-index:2}.eyebrow{display:flex;align-items:center;gap:13px;color:var(--gold);font-size:10px;letter-spacing:.3em;text-transform:uppercase;font-weight:700}.eyebrow:before{content:"";width:35px;height:1px;background:var(--gold)}h1{font:400 clamp(55px,9.5vw,116px)/.94 var(--serif);letter-spacing:-.055em;margin:29px 0 24px;max-width:780px}h1 span{color:var(--gold2);font-style:italic}.hero-copy>p{max-width:475px;color:#b8b7b3;font-size:15px;line-height:1.9}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:35px}.button{min-height:51px;padding:0 24px;display:inline-flex;align-items:center;justify-content:center;gap:12px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800;transition:transform .2s,background .2s,border-color .2s}.button:hover{transform:translateY(-3px)}.button-primary{background:linear-gradient(110deg,#f0dfb8,#c7a76a);color:#17140e;box-shadow:0 12px 35px #d9bd8320}.button-outline{border:1px solid #ffffff42;color:#f0eee8}.button svg{width:15px;height:15px}.hero-note{margin-top:23px;color:#777873;font-size:10px;letter-spacing:.09em}
+    .hero-art{position:absolute;z-index:-1;right:1%;top:50%;transform:translateY(-50%);width:min(42vw,510px);aspect-ratio:.78;opacity:.88}.halo{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(ellipse,#d6b77924,transparent 65%);filter:blur(20px)}.frame{position:absolute;inset:7% 12%;border:1px solid #d9bd8355;transform:rotate(7deg);background:linear-gradient(155deg,#ffffff09,#ffffff00 35%,#d9bd830a);box-shadow:0 35px 100px #000b,inset 0 0 60px #d9bd8308}.frame:before,.frame:after{content:"";position:absolute;border:1px solid #d9bd832b;inset:12px}.frame:after{inset:25px}.monogram{position:absolute;inset:0;display:grid;place-items:center;font:italic 300 clamp(150px,27vw,330px)/1 var(--serif);color:#d9bd83;text-shadow:0 0 70px #d9bd8340;letter-spacing:-.12em}.art-caption{position:absolute;bottom:12%;left:0;right:0;text-align:center;color:#d9bd83;font-size:9px;letter-spacing:.42em;text-transform:uppercase}
+    .scroll-cue{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;color:#777;font-size:9px;letter-spacing:.25em;text-transform:uppercase}.scroll-cue:after{content:"";width:40px;height:1px;background:#8d7956}
+    .section{padding:110px 0;border-bottom:1px solid var(--line)}.container{width:min(1100px,calc(100% - 48px));margin:auto}.section-kicker{color:var(--gold);font-size:10px;letter-spacing:.28em;text-transform:uppercase}.section-title{font:400 clamp(38px,6vw,68px)/1.05 var(--serif);letter-spacing:-.035em;margin:16px 0 20px}.section-title em{color:var(--gold2);font-weight:400}.intro{max-width:620px;color:var(--muted);font-size:15px;line-height:1.9}.manifesto{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}.manifesto-quote{font:italic clamp(26px,3.7vw,43px)/1.35 var(--serif);color:#e7dfd0;border-left:1px solid var(--gold);padding:10px 0 10px 30px}.manifesto-quote span{display:block;font:10px/1.5 system-ui,sans-serif;color:var(--gold);letter-spacing:.22em;text-transform:uppercase;margin-top:25px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ffffff1a;border:1px solid #ffffff1a;margin-top:50px}.feature{background:#0c0e12;padding:33px 28px;min-height:220px}.feature-num{color:var(--gold);font:italic 26px var(--serif)}.feature h3{font:400 23px var(--serif);margin:22px 0 9px}.feature p{color:#92928f;font-size:13px;line-height:1.8;margin:0}
+    .download{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 50%,#a1804720,transparent 42%),#0c0d10}.download-inner{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px}.download .section-title{max-width:620px}.download-panel{width:240px;border:1px solid #d9bd8355;padding:24px;text-align:center;background:linear-gradient(145deg,#ffffff0b,#ffffff02)}.download-emblem{width:66px;height:66px;margin:0 auto 17px}.download-panel strong{display:block;font:22px var(--serif);font-weight:400}.download-panel small{display:block;color:#92928f;font-size:10px;letter-spacing:.13em;margin:5px 0 19px}.download-panel .button{width:100%;padding:0 12px}
+    .footer{padding:35px 0 45px}.footer-top{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.footer-copy{color:#777873;font-size:11px}.footer-links{display:flex;gap:24px;flex-wrap:wrap}.footer-links a{font-size:10px;color:#b8b5ad;letter-spacing:.12em;text-transform:uppercase}.footer-links a:hover{color:var(--gold2)}.footer-bottom{border-top:1px solid var(--line);margin-top:27px;padding-top:18px;color:#62635f;font-size:10px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}@keyframes orbit{to{transform:rotate(360deg)}}@media(max-width:800px){.links{gap:15px}.links a{font-size:9px}.hero-art{right:-13%;width:64vw;opacity:.48}.hero-copy{max-width:650px}.manifesto{grid-template-columns:1fr;gap:35px}.download-inner{grid-template-columns:1fr}.download-panel{width:min(100%,340px)}}@media(max-width:560px){.topbar{height:68px}.nav{width:calc(100% - 30px)}.brand-mark{width:34px;height:34px}.brand-name{font-size:11px}.links a:not(.nav-cta){display:none}.nav-cta{padding:9px 11px;font-size:9px}.hero{min-height:calc(92svh - 68px)}.hero-inner,.container{width:calc(100% - 38px)}.hero-inner{padding:75px 0 90px}.hero-art{right:-27%;width:82vw;top:55%;opacity:.31}h1{font-size:clamp(54px,15vw,82px)}.hero-copy>p{font-size:14px;max-width:360px}.button{min-height:49px;padding:0 17px;font-size:9px}.section{padding:78px 0}.features{grid-template-columns:1fr}.feature{min-height:0;padding:25px}.feature h3{margin-top:12px}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <header><div class="wrap"><div class="brand">NEXORA AI DRAMA</div></div></header>
-  <main class="wrap">
-    <div class="eyebrow">Official Android app</div>
-    <h1>Short stories.<br><span style="color:var(--cyan)">Big emotions.</span></h1>
-    <p>Download NEXORA AI DRAMA for Android and enjoy serialized vertical micro-dramas on your phone. Episodes are watched inside the installed Android app, not on this website.</p>
-    <div class="actions">
-      <a class="btn" href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/releases/latest/download/NEXORA-AI-DRAMA-release.apk">Download APK</a>
-      <a class="btn secondary" href="update.html">Update installed app</a>
-      <a class="btn secondary" href="#install">How to install</a>
-      <a class="btn secondary" href="/privacy-policy.html">Privacy Policy</a>
-    </div>
-    <section id="install">
-      <h2>Install the app</h2>
-      <p>Tap “Download APK” to start downloading the latest published Android APK directly to your device. You will not need to browse GitHub releases or select an asset.</p>
-      <p>When the download finishes, open the APK and follow Android's installation prompts. If Android asks, allow your browser or file manager to install this APK. Then open NEXORA AI DRAMA and start watching.</p>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="NEXORA AI DRAMA home">
+        <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="NEXORA emblem"><path d="M7 39V9h7l20 22V9h7v30h-7L14 17v22z" fill="none" stroke="#d9bd83" stroke-width="1.6"/><path d="M3 44h42" stroke="#d9bd83" stroke-opacity=".45"/></svg>
+        <span><span class="brand-name">NEXORA</span><span class="brand-sub">AI DRAMA · OFFICIAL</span></span>
+      </a>
+      <div class="links">
+        <a href="#world">The world</a><a href="#experience">Experience</a><a href="#download" class="nav-cta">Get the app ↗</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow">A new dimension of drama</div>
+          <h1 id="hero-title">Stories<br>Beyond the <span>Screen.</span></h1>
+          <p>Enter a world of unforgettable moments, powerful emotions, and stories made to stay with you. Your next obsession begins with NEXORA.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/releases/latest/download/NEXORA-AI-DRAMA-release.apk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg>
+              Download the app
+            </a>
+            <a class="button button-outline" href="#world">Discover NEXORA <span aria-hidden="true">↘</span></a>
+          </div>
+          <div class="hero-note">THE OFFICIAL ANDROID EXPERIENCE · PACKAGE: COM.DEVCEDRICK.NEXORAAIDRAMA</div>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="halo"></div><div class="frame"></div><div class="monogram">N</div><div class="art-caption">N · E · X · O · R · A</div></div>
+      </div>
+      <div class="scroll-cue">Scroll to explore</div>
     </section>
-    <div class="grid">
-      <article class="card"><h2>Discover stories</h2><p>Browse available drama titles and choose a story that interests you.</p></article>
-      <article class="card"><h2>Watch in the app</h2><p>Episodes are viewed inside the installed NEXORA AI DRAMA Android application.</p></article>
-      <article class="card"><h2>Made for mobile</h2><p>Enjoy a portrait-friendly viewing experience designed for Android phones.</p></article>
-    </div>
-    <section>
-      <h2>Always get the latest version</h2>
-      <p>The download link automatically targets the APK asset attached to the latest published GitHub release. When a newer release is published with the same APK filename, this website link continues to download that newer version.</p>
+    <section class="section" id="world">
+      <div class="container manifesto reveal">
+        <div>
+          <div class="section-kicker">01 — The NEXORA world</div>
+          <h2 class="section-title">Every second<br>has a <em>story.</em></h2>
+          <p class="intro">NEXORA AI DRAMA is a mobile-first destination for vertical micro-dramas. Discover a story, step into the moment, and keep watching wherever life takes you.</p>
+        </div>
+        <blockquote class="manifesto-quote">“Some stories entertain you. The unforgettable ones make you feel something.”<span>The NEXORA point of view</span></blockquote>
+      </div>
     </section>
-    <section>
-      <h2>About this website</h2>
-      <p>This is the official information and direct APK download page for NEXORA AI DRAMA. It does not host the streaming catalogue or play episodes in a web browser.</p>
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="reveal"><div class="section-kicker">02 — The experience</div><h2 class="section-title">Made for the <em>moment.</em></h2><p class="intro">A focused viewing experience built around the stories you want to discover and the moments you do not want to miss.</p></div>
+        <div class="features">
+          <article class="feature reveal"><div class="feature-num">01</div><h3>Discover</h3><p>Find drama titles and stories waiting for your next watch.</p></article>
+          <article class="feature reveal"><div class="feature-num">02</div><h3>Immerse</h3><p>Watch vertical episodes in the NEXORA Android app, designed for your phone.</p></article>
+          <article class="feature reveal"><div class="feature-num">03</div><h3>Continue</h3><p>Return to the stories you love and continue your viewing journey.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section download" id="download">
+      <div class="container download-inner">
+        <div class="reveal">
+          <div class="section-kicker">03 — Your next story starts here</div>
+          <h2 class="section-title">Enter the world<br>of <em>NEXORA.</em></h2>
+          <p class="intro">Get the official Android app and experience NEXORA AI DRAMA on your device. The download link takes you directly to the latest published APK.</p>
+          <div class="hero-actions"><a class="button button-primary" href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/releases/latest/download/NEXORA-AI-DRAMA-release.apk">Download for Android ↗</a><a class="button button-outline" href="/update.html">Update the app</a></div>
+        </div>
+        <aside class="download-panel reveal">
+          <svg class="download-emblem" viewBox="0 0 72 72" aria-label="NEXORA logo"><rect x="1" y="1" width="70" height="70" fill="none" stroke="#d9bd83" stroke-opacity=".55"/><path d="M17 54V18h8l22 25V18h8v36h-8L25 29v25z" fill="none" stroke="#d9bd83" stroke-width="1.8"/></svg>
+          <strong>NEXORA AI DRAMA</strong><small>OFFICIAL ANDROID APP</small>
+          <a class="button button-primary" href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/releases/latest/download/NEXORA-AI-DRAMA-release.apk">Get the APK ↗</a>
+        </aside>
+      </div>
     </section>
   </main>
-  <footer><div class="wrap">© 2026 NEXORA AI DRAMA. All rights reserved. · <a href="/privacy-policy.html" style="color:#55d9e8">Privacy Policy</a></div></footer>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a class="brand" href="/" aria-label="NEXORA AI DRAMA home"><svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M7 39V9h7l20 22V9h7v30h-7L14 17v22z" fill="none" stroke="#d9bd83" stroke-width="1.6"/></svg><span><span class="brand-name">NEXORA</span><span class="brand-sub">AI DRAMA · OFFICIAL</span></span></a>
+        <div class="footer-links"><a href="/privacy-policy.html">Privacy Policy</a><a href="/update.html">App Update</a><a href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/issues">Support</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 NEXORA AI DRAMA. All rights reserved.</span><span>Stories Beyond the Screen.</span></div>
+    </div>
+  </footer>
+  <script>
+    (function(){
+      var items=document.querySelectorAll('.reveal');
+      if(!('IntersectionObserver' in window)||window.matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(function(el){el.classList.add('visible')});return}
+      var observer=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
+      items.forEach(function(el){observer.observe(el)});
+    })();
+  </script>
 </body>
 </html>
