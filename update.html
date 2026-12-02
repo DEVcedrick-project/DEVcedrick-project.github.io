@@ -63,8 +63,13 @@ footer{width:min(100%,1040px);border-top:1px solid var(--line);padding:19px 0 8p
   const response=await fetch(manifestUrl+'?t='+Date.now(),{cache:'no-store'});
   if(!response.ok)throw new Error('Release information is unavailable ('+response.status+').');
   release=await response.json();
-  if(!/^v?\d+\.\d+\.\d+$/.test(String(release.version||''))||!/^https:\/\//i.test(String(release.downloadUrl||''))||!/^[a-f0-9]{64}$/i.test(String(release.sha256||'')))throw new Error('The release information is incomplete or invalid.');
-  version.textContent=String(release.version).startsWith('v')?release.version:'v'+release.version;
+  const rawVersion=String(release.version||'').trim();
+  if(!/^v?\d+\.\d+\.\d+$/.test(rawVersion)||!/^[a-f0-9]{64}$/i.test(String(release.sha256||'')))throw new Error('The release information is incomplete or invalid.');
+  const normalizedVersion=rawVersion.startsWith('v')?rawVersion:'v'+rawVersion;
+  const releaseUrl=new URL(String(release.downloadUrl||''));
+  const expectedPath='/DEVcedrick-project/NEXORA-AI-DRAMA/releases/download/'+normalizedVersion+'/NEXORA-AI-DRAMA-release.apk';
+  if(releaseUrl.protocol!=='https:'||releaseUrl.hostname!=='github.com'||releaseUrl.username||releaseUrl.password||releaseUrl.port||releaseUrl.pathname!==expectedPath||releaseUrl.search||releaseUrl.hash)throw new Error('The release URL is not the exact official NEXORA APK.');
+  version.textContent=normalizedVersion;
   notes.textContent=String(release.notes||'Performance improvements and fixes.').slice(0,1000);
   button.href=release.downloadUrl;button.setAttribute('aria-disabled','false');
   verified.textContent='● MANIFEST VALID';status.textContent='Official release manifest is valid. Package verification continues inside the installed NEXORA app.';
