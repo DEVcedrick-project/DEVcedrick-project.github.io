@@ -50,7 +50,7 @@ footer{width:min(100%,1040px);border-top:1px solid var(--line);padding:19px 0 8p
 <a class="btn" id="updateNow" href="#" aria-disabled="true"><span>UPDATE THE APP</span><span aria-hidden="true">↗</span></a>
 <p class="status" id="status" role="status" aria-live="polite"><span class="spin"></span>Connecting to the official release manifest…</p>
 </section>
-<div class="security"><div><b>01 · Verified release</b>Release metadata and checksum are checked before the update action is enabled.</div><div><b>02 · Keep your app</b>The update action attempts to reopen your installed NEXORA app. It does not ask you to uninstall first.</div></div>
+<div class="security"><div><b>01 · Verified release</b>The release manifest and SHA-256 field format are checked here. The installed app performs the package verification during its update flow.</div><div><b>02 · Keep your app</b>The update action attempts to reopen your installed NEXORA app. It does not ask you to uninstall first.</div></div>
 <p class="note">If the app does not open, launch NEXORA AI DRAMA and use its built-in update flow. Availability depends on a compatible installed app and a correctly published release manifest.</p>
 </main>
 <footer><span>© 2026 NEXORA AI DRAMA</span><span><a href="/privacy-policy.html">Privacy Policy</a> · <a href="https://github.com/DEVcedrick-project/NEXORA-AI-DRAMA/issues">Support</a></span></footer>
@@ -67,7 +67,7 @@ footer{width:min(100%,1040px);border-top:1px solid var(--line);padding:19px 0 8p
   version.textContent=String(release.version).startsWith('v')?release.version:'v'+release.version;
   notes.textContent=String(release.notes||'Performance improvements and fixes.').slice(0,1000);
   button.href=release.downloadUrl;button.setAttribute('aria-disabled','false');
-  verified.textContent='● RELEASE VERIFIED';status.textContent='Official release verified. Tap the button to continue in NEXORA.';
+  verified.textContent='● MANIFEST VALID';status.textContent='Official release manifest is valid. Package verification continues inside the installed NEXORA app.';
   button.addEventListener('click',function(event){
    if(!release)return;event.preventDefault();button.setAttribute('aria-disabled','true');status.textContent='Opening NEXORA to continue the update…';
    let appOpened=false;
